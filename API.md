@@ -2,5 +2,5 @@
 
 ## Postman API Docs 링크
 
-[dreamteam API](https://documenter.getpostman.com/view/14894848/UzBnpRWX#hola-clone-coding)
-[여긴 ](https://documenter.getpostman.com/view/14894848/UzBnpRWX)
+[dreamteam API V1](https://documenter.getpostman.com/view/14894848/UzBnpRWX#hola-clone-coding)
+[dreamteam API V2](https://documenter.getpostman.com/view/14894848/UzBnpRWX)
